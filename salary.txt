@@ -1,0 +1,3 @@
+weekly = float(input("Enter weekly wages: "))
+monthly = weekly * 4
+print("Monthly Salary:", monthly)s
