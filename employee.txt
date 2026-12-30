@@ -1,0 +1,4 @@
+name = input("Enter Employee Name: ")
+id = input("Enter Employee ID: ")
+phone = input("Enter Phone Number: ")
+print(name, id, phone)
